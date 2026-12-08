@@ -4,6 +4,6 @@
   "private": true,
   "dependencies": {
     "quokkaberry-dbc-e-o7k1zo": "1.0.0",
-    "quokkaberry-dbc-a-o7k1zo": "1.0.0"
+    "quokkaberry-dbc-a-o7k1zo": "1.0.2"
   }
 }
